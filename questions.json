@@ -1,0 +1,240 @@
+{
+  "heading": "Volume",
+  "topics": [
+    {
+        "heading": "Volume",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["The volume of the given rectangular prism is 1800 cm³. Determine the value of x."],
+    "options": [
+      {"text": "5 cm"},
+      {"text": "4 cm"},
+      {"text": "3 cm"},
+      {"text": "2 cm"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the value x in the given shape, if its volume is 2100 cm³."],
+    "options": [
+      {"text": "6 cm"},
+      {"text": "7 cm"},
+      {"text": "9 cm"},
+      {"text": "10 cm"}
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["Find the volume of the given shape formed by small cubes, each of length 1 inch."],
+    "options": [
+      {"text": "6 in³"},
+      {"text": "3 in³"},
+      {"text": "4 in³"},
+      {"text": "5 in³"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 4,
+    "question": ["Find the volume of the given shape formed by small cubes, each of length 2 inch."],
+    "options": [
+      {"text": "60 in³"},
+      {"text": "34 in³"},
+      {"text": "48 in³"},
+      {"text": "36 in³"}
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Alex is building a wooden storage box in the shape of a cuboid. The box measures 60 cm in length, 40 cm in width, and 30 cm in height. However, due to internal compartments, only 75% of the box's volume is usable for storage. How much volume is available for storage?"],
+    "options": [
+      {"text": "54,000 cm³"},
+      {"text": "72,000 cm³"},
+      {"text": "90,000 cm³"},
+      {"text": "112,500 cm³"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["A square-based prism has a base side length of 9 cm and a height of 20 cm. If the side length of the base is tripled while keeping the height the same, how many times larger will the new volume be?"],
+    "options": [
+      {"text": "3 times"},
+      {"text": "6 times"},
+      {"text": "9 times"},
+      {"text": "12 times"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": ["A triangular prism has a base width of 10 cm, a base height of 5 cm, and a prism length of 12 cm. If the length of the prism is doubled while keeping the base dimensions the same, what will be the new volume?"],
+    "options": [
+      {"text": "400 cm³"},
+      {"text": "600 cm³"},
+      {"text": "800 cm³"},
+      {"text": "1000 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["A toy manufacturer is designing a cube-shaped gift box. The volume of the box is 1,000 cm³. What is the length of one side of the box?"],
+    "options": [
+      {"text": "8 cm"},
+      {"text": "9 cm"},
+      {"text": "10 cm"},
+      {"text": "12 cm"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Sarah has a fish tank in the shape of a rectangular prism. The tank is 80 cm long, 50 cm wide, and 40 cm deep. However, she only fills it to 75% of its full capacity. How much water is actually in the tank?"],
+    "options": [
+      {"text": "120,000 cm³"},
+      {"text": "160,000 cm³"},
+      {"text": "180,000 cm³"},
+      {"text": "200,000 cm³"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["A water tank is shaped like a pentagonal prism with a base area of 45 cm² and a height of 10 cm. However, the tank is only filled to 80% of its capacity. What is the volume of the water inside the tank?"],
+    "options": [
+      {"text": "340 cm³"},
+      {"text": "360 cm³"},
+      {"text": "400 cm³"},
+      {"text": "450 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["A hexagonal prism sculpture is placed on a stand. The prism has a base area of 60 cm² and a height of 25 cm. If a block is carved out from the middle, removing 20% of the original volume, what is the remaining volume of the prism?"],
+    "options": [
+      {"text": "1100 cm³"},
+      {"text": "1000 cm³"},
+      {"text": "1200 cm³"},
+      {"text": "1500 cm³"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Max is filling a fish tank that is shaped like a rectangular prism. The tank is 60 cm long, 30 cm wide, and 40 cm tall. However, due to a design flaw, the tank has a built-in rock section that takes up exactly 3,600 cm³ of space. What is the actual amount of water the tank can hold?"],
+    "options": [
+      {"text": "72,000 cm³"},
+      {"text": "68,400 cm³"},
+      {"text": "70,200 cm³"},
+      {"text": "65,000 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["A triangular prism has a base that is a right triangle with a base of 8 cm and a height of 6 cm. The prism itself is 15 cm long. A cube of side 4 cm is placed inside the prism, taking up some space. What is the remaining volume inside the prism?"],
+    "options": [
+      {"text": "360 cm³"},
+      {"text": "288 cm³"},
+      {"text": "192 cm³"},
+      {"text": "296 cm³"}
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["A carpenter builds a wooden rectangular prism box that is 50 cm long, 25 cm wide, and 40 cm high. He realizes that the lid of the box has a hollow indentation of 5 cm deep, matching the full area of the top. How much storage space does the box actually have?"],
+    "options": [
+      {"text": "50,000 cm³"},
+      {"text": "48,750 cm³"},
+      {"text": "43,750 cm³"},
+      {"text": "49,500 cm³"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["The diagram shows a rectangular box partly filled with cubes of side 5 cm. How many more of these cubes are required to fill the box?"],
+    "options": [
+      {"text": "230"},
+      {"text": "238"},
+      {"text": "245"},
+      {"text": "250"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["This rectangular box is partly filled with cubes of side 1 cm. How many more of these cubes are required to fill the box?"],
+    "options": [
+      {"text": "310"},
+      {"text": "312"},
+      {"text": "314"},
+      {"text": "318"}
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["This rectangular box is partly filled with cubes of side 1 cm. How many more of these cubes are required to fill the box?"],
+    "options": [
+      {"text": "340"},
+      {"text": "330"},
+      {"text": "320"},
+      {"text": "310"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 18,
+    "question": ["A rectangular prism-shaped box has a base area of 80 cm² and a height of 25 cm. However, 10% of the volume is filled with packaging foam. What is the actual space left for storage?"],
+    "options": [
+      {"text": "1600 cm³"},
+      {"text": "1800 cm³"},
+      {"text": "1850 cm³"},
+      {"text": "2000 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["A pentagonal prism aquarium has a base area of 90 cm² and a height of 20 cm. A set of decorations inside displaces 30% of the water capacity. What is the remaining water volume?"],
+    "options": [
+      {"text": "1200 cm³"},
+      {"text": "1260 cm³"},
+      {"text": "1350 cm³"},
+      {"text": "1400 cm³"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["A cuboidal tank has a base area of 100 cm² and a height of 50 cm. Due to a pipe running through, 18% of the space cannot be used. What is the actual usable water capacity?"],
+    "options": [
+      {"text": "4100 cm³"},
+      {"text": "4200 cm³"},
+      {"text": "4300 cm³"},
+      {"text": "4400 cm³"}
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/8.png"
+  }
+]
+
+
+      }
+  ]
+}
